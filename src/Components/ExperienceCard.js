@@ -8,41 +8,68 @@ const ExperienceCard = (props) => {
 
     return (
         <div className={expand ? "ExperienceCard Expand" : "ExperienceCard"}>
-            <div className="companyAndInfo">
+            <div
+                className="companyAndInfo"
+                onClick={() => setExpand(!expand)}
+                role="button"
+                tabIndex={0}
+                aria-expanded={expand}
+                onKeyDown={(e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault();
+                        setExpand(!expand);
+                    }
+                }}
+            >
                 <div className="companyLogo">
-                    <a href={props.link} target="_blank" rel="noreferrer">
-                        <img src={props.logo} alt="not available" />
+                    <a
+                        href={props.link}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                    >
+                        <img src={props.logo} alt={props.companyName} />
                     </a>
                 </div>
                 <div className="information">
                     <p>
                         <b>
-                            <a href={props.link} target="_blank" rel="noreferrer">
+                            <a
+                                href={props.link}
+                                target="_blank"
+                                rel="noreferrer"
+                                onClick={(e) => e.stopPropagation()}
+                            >
                                 {props.companyName}
                             </a>
                         </b>{" "}
                         - {props.position}
                     </p>
-                    <p> {props.date} </p>
+                    <p>{props.date}</p>
                 </div>
-            </div>
-            <div className="icon">
-                <FontAwesomeIcon
-                    icon={faAngleDown}
-                    size="2xl"
-                    onClick={() => setExpand(!expand)}
-                    className={expand ? "arrow up" : "arrow"}
-                />
+                <div className="icon">
+                    <FontAwesomeIcon
+                        icon={faAngleDown}
+                        size="xl"
+                        className={expand ? "arrow up" : "arrow"}
+                    />
+                </div>
             </div>
             <div className="description-wrapper">
                 <div className="description">
-                    <p>{props.description}</p>
-                    <div className="skills">
-                        {props.skills.map((skill, index) => (
-                            <span key={index}> {skill} </span>
-                        ))}
+                    <div className="description-content">
+                        <p>{props.description}</p>
+                        {props.skills && props.skills.length > 0 && (
+                            <div className="skills">
+                                {props.skills.map((skill, index) => (
+                                    <span key={index}>{skill}</span>
+                                ))}
+                            </div>
+                        )}
+                        {props.location && (
+                            <p className="location">{props.location}</p>
+                        )}
                     </div>
-                    <p className="location"> {props.location}</p>
                 </div>
             </div>
         </div>
