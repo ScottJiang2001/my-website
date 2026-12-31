@@ -10,6 +10,7 @@ const Experience = () => {
 			<Header Section="Experience" />
 			{experiences.map((company) => (
 				<ExperienceCard
+					key={`${company.name}-${company.date}`}
 					logo={company.logo}
 					companyName={company.name}
 					position={company.position}

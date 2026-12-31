@@ -159,9 +159,19 @@ export const skillStrings = [
 
 export const experiences = [
     {
+        logo: amazonLogo,
+        name: "Amazon",
+        position: "Software Development Engineer",
+        date: "August 2025 - Present",
+        link: "https://www.amazon.com/",
+        location: "Vancouver, BC",
+        skills: [],
+        description: "💳 Amazon Payments - Recurring Payments"
+    },
+    {
         logo: teslaLogo,
         name: "Tesla",
-        position: "Incoming Software Engineer Intern",
+        position: "Software Engineer Intern",
         date: "Sept 2024 - Dec 2024",
         link: "https://www.tesla.com/",
         location: "Fremont, CA",
