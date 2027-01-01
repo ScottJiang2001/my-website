@@ -1,16 +1,47 @@
 .App {
-	background-color: #008bde;
-	background-image: linear-gradient(90deg, #008bde 0%, #d800ff 100%);
-	font-family: "Montserrat", sans-serif;
-	height: 100%;
-	max-width: 100%;
-	width: 100vw;
+	position: relative;
+	min-height: 100vh;
+	width: 100%;
+	background-color: var(--bg-primary);
+	background-image:
+		radial-gradient(ellipse 80% 50% at 15% 0%, rgba(0, 139, 222, 0.22), transparent 60%),
+		radial-gradient(ellipse 70% 45% at 88% 12%, rgba(168, 85, 247, 0.2), transparent 60%),
+		radial-gradient(ellipse 65% 40% at 50% 60%, rgba(56, 189, 248, 0.08), transparent 65%),
+		radial-gradient(ellipse 70% 40% at 80% 95%, rgba(216, 0, 255, 0.14), transparent 60%);
+	color: var(--text-primary);
+	font-family: var(--font-body);
+
+	.main-content {
+		width: 100%;
+		max-width: 980px;
+		margin: 0 auto;
+		padding: 0 24px;
+
+		@media only screen and (max-width: 600px) {
+			padding: 0 18px;
+		}
+	}
+
+	section,
+	#about,
+	#experience,
+	#projects,
+	#contact {
+		scroll-margin-top: 90px;
+	}
 
 	footer {
 		display: flex;
 		align-items: center;
 		justify-content: center;
-		color: white;
-		padding: 20px 20px;
+		color: var(--text-muted);
+		font-size: 0.9rem;
+		padding: 28px 24px 36px;
+		border-top: 1px solid var(--border-subtle);
+		margin-top: 24px;
+
+		p {
+			margin: 0;
+		}
 	}
 }

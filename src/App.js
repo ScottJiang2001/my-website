@@ -1,4 +1,4 @@
-import React, { Component, useState } from "react";
+import React, { useState } from "react";
 import "./App.scss";
 import NavBar from "./Components/NavBar";
 import SideDrawer from "./Components/SideDrawer";
@@ -13,21 +13,19 @@ function App() {
 	const [showMenu, setShowMenu] = useState(false);
 
 	return (
-		<div className="App">
-			<NavBar showMenu={() => setShowMenu(!showMenu)} menu={showMenu} />
-			<SideDrawer show={showMenu} showMenu={() => setShowMenu(!showMenu)}/>
-			{showMenu && (
-				<>
-					<Backdrop showMenu={() => setShowMenu(!showMenu)} />
-				</>
-			)}
-			<Intro />
-			<AboutMe />
-			<Experience/>
-			<Projects />
-			<Contact />
+		<div className="App" id="top">
+			<NavBar showMenu={() => setShowMenu((prev) => !prev)} menu={showMenu} />
+			<SideDrawer show={showMenu} showMenu={() => setShowMenu(false)} />
+			{showMenu && <Backdrop showMenu={() => setShowMenu(false)} />}
+			<main className="main-content">
+				<Intro />
+				<AboutMe />
+				<Experience />
+				<Projects />
+				<Contact />
+			</main>
 			<footer>
-				Designed & Coded by Scott Jiang ❤️
+				<p>Designed &amp; Coded by Scott Jiang</p>
 			</footer>
 		</div>
 	);

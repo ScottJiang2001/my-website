@@ -1,3 +1,4 @@
+import { SiAmazonaws, SiGo } from "react-icons/si"
 import knowhowLogo from "./knowhowLogo.jpg"
 import smartLogo from "./smartLogo.jpg"
 import battleshipProject from "./battleshipProject.png"
@@ -25,7 +26,7 @@ export const JavaLogo = () => (
 export const ReactLogo = () => (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="-11.5 -10.23174 23 20.46348">
         <circle cx="0" cy="0" r="2.05" fill="#61dafb" />
-        <g stroke="#61dafb" stroke-width="1" fill="none">
+        <g stroke="#61dafb" strokeWidth="1" fill="none">
             <ellipse rx="11" ry="4.2" />
             <ellipse rx="11" ry="4.2" transform="rotate(60)" />
             <ellipse rx="11" ry="4.2" transform="rotate(120)" />
@@ -53,7 +54,7 @@ export const SassLogo = () => (
 )
 
 export const PythonLogo = () => (
-    <svg xmlns="http://www.w3.org/2000/svg" height="2490" viewBox="0 0 256 255" preserveAspectRatio="xMinYMin meet"><defs><linearGradient x1="12.959%" y1="12.039%" x2="79.639%" y2="78.201%" id="a"><stop stop-color="#387EB8" offset="0%" /><stop stop-color="#366994" offset="100%" /></linearGradient><linearGradient x1="19.128%" y1="20.579%" x2="90.742%" y2="88.429%" id="b"><stop stop-color="#FFE052" offset="0%" /><stop stop-color="#FFC331" offset="100%" /></linearGradient></defs><path d="M126.916.072c-64.832 0-60.784 28.115-60.784 28.115l.072 29.128h61.868v8.745H41.631S.145 61.355.145 126.77c0 65.417 36.21 63.097 36.21 63.097h21.61v-30.356s-1.165-36.21 35.632-36.21h61.362s34.475.557 34.475-33.319V33.97S194.67.072 126.916.072zM92.802 19.66a11.12 11.12 0 0 1 11.13 11.13 11.12 11.12 0 0 1-11.13 11.13 11.12 11.12 0 0 1-11.13-11.13 11.12 11.12 0 0 1 11.13-11.13z" fill="url(#a)" /><path d="M128.757 254.126c64.832 0 60.784-28.115 60.784-28.115l-.072-29.127H127.6v-8.745h86.441s41.486 4.705 41.486-60.712c0-65.416-36.21-63.096-36.21-63.096h-21.61v30.355s1.165 36.21-35.632 36.21h-61.362s-34.475-.557-34.475 33.32v56.013s-5.235 33.897 62.518 33.897zm34.114-19.586a11.12 11.12 0 0 1-11.13-11.13 11.12 11.12 0 0 1 11.13-11.131 11.12 11.12 0 0 1 11.13 11.13 11.12 11.12 0 0 1-11.13 11.13z" fill="url(#b)" /></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" height="2490" viewBox="0 0 256 255" preserveAspectRatio="xMinYMin meet"><defs><linearGradient x1="12.959%" y1="12.039%" x2="79.639%" y2="78.201%" id="python-blue"><stop stopColor="#387EB8" offset="0%" /><stop stopColor="#366994" offset="100%" /></linearGradient><linearGradient x1="19.128%" y1="20.579%" x2="90.742%" y2="88.429%" id="python-yellow"><stop stopColor="#FFE052" offset="0%" /><stop stopColor="#FFC331" offset="100%" /></linearGradient></defs><path d="M126.916.072c-64.832 0-60.784 28.115-60.784 28.115l.072 29.128h61.868v8.745H41.631S.145 61.355.145 126.77c0 65.417 36.21 63.097 36.21 63.097h21.61v-30.356s-1.165-36.21 35.632-36.21h61.362s34.475.557 34.475-33.319V33.97S194.67.072 126.916.072zM92.802 19.66a11.12 11.12 0 0 1 11.13 11.13 11.12 11.12 0 0 1-11.13 11.13 11.12 11.12 0 0 1-11.13-11.13 11.12 11.12 0 0 1 11.13-11.13z" fill="url(#python-blue)" /><path d="M128.757 254.126c64.832 0 60.784-28.115 60.784-28.115l-.072-29.127H127.6v-8.745h86.441s41.486 4.705 41.486-60.712c0-65.416-36.21-63.096-36.21-63.096h-21.61v30.355s1.165 36.21-35.632 36.21h-61.362s-34.475-.557-34.475 33.32v56.013s-5.235 33.897 62.518 33.897zm34.114-19.586a11.12 11.12 0 0 1-11.13-11.13 11.12 11.12 0 0 1 11.13-11.131 11.12 11.12 0 0 1 11.13 11.13 11.12 11.12 0 0 1-11.13 11.13z" fill="url(#python-yellow)" /></svg>
 )
 
 export const CLogo = () => (
@@ -103,49 +104,78 @@ export const emailLogo = () => (
 )
 
 export const SwiftLogo = () => (
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 333334 333015" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd"><defs><linearGradient id="b" gradientUnits="userSpaceOnUse" x1="173948" y1="-2539.76" x2="125024" y2="274914"><stop offset="0" stop-color="#e5a235"/><stop offset="1" stop-color="#d23629"/></linearGradient><linearGradient id="a" gradientUnits="userSpaceOnUse" x1="196383" y1="-1115.35" x2="137302" y2="333952"><stop offset="0" stop-color="#f9b13d"/><stop offset="1" stop-color="#e63830"/></linearGradient></defs><g fill-rule="nonzero"><path d="M73350 243h186101c41094-298 73883 32298 73883 73585v185770c0 40626-32789 73763-73883 73415H73350c-39718 0-72999-32789-72999-73415V73828C351 32541 33632-523 73350 243z" fill="url(#a)"/><path d="M281382 272374s-12972-21008-34183-21008c-21660 0-32351 21008-75206 21008-92987 0-137068-76506-138071-78316 0 519 519 519 519 519L0 158396V73558C0 32462 33572 1 73099 1h66538l48550 49735c52 0 52-519 532-1015 110252 76190 74705 158613 74705 158613s30525 34574 17958 65042z" fill="url(#b)"/><path d="M189263 49490c109868 74795 74378 157625 74378 157625s30534 34878 18035 65459c0 0-12991-21231-34161-21231-21219 0-33928 21231-75302 21231-94193 0-137215-78533-137215-78533 83546 56856 141921 16544 141921 16544C138636 188424 57167 83892 57167 83892c70392 59101 100324 74754 100324 74754-17690-14066-68076-87098-68076-87098 41046 40763 121543 98528 121543 98528 22163-64076-21694-120586-21694-120586z" fill="#fefefe"/></g></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 333334 333015" shapeRendering="geometricPrecision" textRendering="geometricPrecision" imageRendering="optimizeQuality" fillRule="evenodd" clipRule="evenodd"><defs><linearGradient id="swift-shade" gradientUnits="userSpaceOnUse" x1="173948" y1="-2539.76" x2="125024" y2="274914"><stop offset="0" stopColor="#e5a235"/><stop offset="1" stopColor="#d23629"/></linearGradient><linearGradient id="swift-bg" gradientUnits="userSpaceOnUse" x1="196383" y1="-1115.35" x2="137302" y2="333952"><stop offset="0" stopColor="#f9b13d"/><stop offset="1" stopColor="#e63830"/></linearGradient></defs><g fillRule="nonzero"><path d="M73350 243h186101c41094-298 73883 32298 73883 73585v185770c0 40626-32789 73763-73883 73415H73350c-39718 0-72999-32789-72999-73415V73828C351 32541 33632-523 73350 243z" fill="url(#swift-bg)"/><path d="M281382 272374s-12972-21008-34183-21008c-21660 0-32351 21008-75206 21008-92987 0-137068-76506-138071-78316 0 519 519 519 519 519L0 158396V73558C0 32462 33572 1 73099 1h66538l48550 49735c52 0 52-519 532-1015 110252 76190 74705 158613 74705 158613s30525 34574 17958 65042z" fill="url(#swift-shade)"/><path d="M189263 49490c109868 74795 74378 157625 74378 157625s30534 34878 18035 65459c0 0-12991-21231-34161-21231-21219 0-33928 21231-75302 21231-94193 0-137215-78533-137215-78533 83546 56856 141921 16544 141921 16544C138636 188424 57167 83892 57167 83892c70392 59101 100324 74754 100324 74754-17690-14066-68076-87098-68076-87098 41046 40763 121543 98528 121543 98528 22163-64076-21694-120586-21694-120586z" fill="#fefefe"/></g></svg>
+)
+
+export const AWSLogo = () => (
+    <SiAmazonaws color="#FF9900" aria-label="AWS" />
+)
+
+export const GoLogo = () => (
+    <SiGo color="#00ADD8" aria-label="Go" />
 )
 
 
 
 export const Skills = [
     {
+        name: "AWS",
+        logo: AWSLogo
+    },
+    {
+        name: "Go",
+        logo: GoLogo
+    },
+    {
+        name: "Swift",
         logo: SwiftLogo
     },
     {
+        name: "Java",
         logo: JavaLogo
     },
     {
+        name: "React",
         logo: ReactLogo
     },
     {
+        name: "Django",
         logo: DjangoLogo
     },
     {
+        name: "Sass",
         logo: SassLogo
     },
     {
+        name: "Python",
         logo: PythonLogo
     },
     {
+        name: "C",
         logo: CLogo
     },
     {
+        name: "Vue",
         logo: VueLogo
     },
     {
+        name: "Git",
         logo: GitLogo
     },
     {
+        name: "HTML",
         logo: HTMLLogo
     },
     {
+        name: "CSS",
         logo: CSSLogo
     },
     {
+        name: "JavaScript",
         logo: JavaScriptLogo
     },
     {
+        name: "Pug",
         logo: PugLogo
     }
 ]
@@ -192,7 +222,7 @@ export const experiences = [
         logo: smartLogo,
         name: "SMART",
         position: "Software Engineer Intern",
-        date: "Janurary 2022 - August 2022",
+        date: "January 2022 - August 2022",
         link: "https://legacy.smarttech.com/en/lumio",
         location: "Calgary, AB",
         skills: ["Vue", "Javascript", "Jest", "HTML", "Sass", "Pug"],
@@ -238,7 +268,7 @@ export const projects = [
     {
         name: "DormBuddy (Calgary Hacks 2021)",
         image: dormbuddyProject,
-        description: "DormBuddy allow students to move around in an e-dorm virtual environment, video call, and text each other. Students move between dorms and can interact with others and return to sessions.",
+        description: "DormBuddy allows students to move around in an e-dorm virtual environment, video call, and text each other. Students move between dorms and can interact with others and return to sessions.",
         skills: ["HTML", "CSS", "Javascript", "Vue"],
         github: "https://github.com/BenjaminSao/DormBuddies",
         devpost: "https://devpost.com/software/dormbuddy"
@@ -246,7 +276,7 @@ export const projects = [
     {
         name: "This Website!",
         image: websiteProject,
-        description: "Personal porfolio for showing my expereience and projects. Built with ReactJS",
+        description: "Personal portfolio for showing my experience and projects. Built with ReactJS.",
         skills: ["React", "HTML", "Sass", "Javascript", "Figma"],
         github: "https://github.com/ScottJiang2001/my-website",
         devpost: false
@@ -255,18 +285,22 @@ export const projects = [
 
 export const contacts = [
     {
+        label: "GitHub",
         logo: githubLogo(),
         link: "https://github.com/ScottJiang2001"
     },
     {
+        label: "LinkedIn",
         logo: linkedinLogo(),
         link: "https://www.linkedin.com/in/scottjiang/"
     },
     {
+        label: "Instagram",
         logo: instagramLogo(),
         link: "https://www.instagram.com/scott_jiangg/"
     },
     {
+        label: "Email",
         logo: emailLogo(),
         link: "mailto:scottjiang19@gmail.com"
     }

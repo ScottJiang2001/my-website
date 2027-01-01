@@ -1,26 +1,60 @@
 .Contact {
-	padding-bottom: 50px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 56px 0 40px;
+
+	.contact-subtitle {
+		margin: -16px 0 28px;
+		color: var(--text-secondary);
+		font-size: 1.02rem;
+		text-align: center;
+	}
 
 	.contactLogos {
+		display: flex;
+		flex-direction: row;
 		align-items: center;
 		justify-content: center;
-		flex-direction: row;
-		display: flex;
+		flex-wrap: wrap;
+		gap: 18px;
 
-		span {
-			padding: 20px 40px 0px;
-
-			@media only screen and (max-width: 575px) {
-				padding: 20px 30px 0px;
-			}
+		.contact-icon-btn {
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			width: 56px;
+			height: 56px;
+			border-radius: 16px;
+			background-color: var(--surface-card);
+			border: 1px solid var(--border-subtle);
+			transition: transform 0.2s ease, background-color 0.2s ease,
+				border-color 0.2s ease, box-shadow 0.2s ease;
 
 			svg {
-				width: 40px;
-				height: 40px;
+				width: 24px;
+				height: 24px;
+				transition: transform 0.2s ease;
+			}
 
-				@media only screen and (max-width: 575px) {
-					width: 30px;
-					height: 30px;
+			&:hover {
+				transform: translateY(-3px);
+				background-color: rgba(168, 85, 247, 0.2);
+				border-color: var(--border-hover);
+				box-shadow: 0 10px 24px rgba(168, 85, 247, 0.22);
+
+				svg {
+					transform: scale(1.08);
+				}
+			}
+
+			@media only screen and (max-width: 575px) {
+				width: 48px;
+				height: 48px;
+
+				svg {
+					width: 20px;
+					height: 20px;
 				}
 			}
 		}

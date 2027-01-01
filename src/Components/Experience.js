@@ -6,7 +6,7 @@ import { experiences } from "./Images/SkillsLogos";
 
 const Experience = () => {
 	return (
-		<div className="Experience" id="experience">
+		<section className="Experience" id="experience">
 			<Header Section="Experience" />
 			{experiences.map((company) => (
 				<ExperienceCard
@@ -15,13 +15,13 @@ const Experience = () => {
 					companyName={company.name}
 					position={company.position}
 					date={company.date}
-                    link={company.link}
-                    location={company.location}
+					link={company.link}
+					location={company.location}
 					skills={company.skills}
 					description={company.description}
 				/>
 			))}
-		</div>
+		</section>
 	);
 };
 
