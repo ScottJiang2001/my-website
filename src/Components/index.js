@@ -1,5 +1,5 @@
-import React from 'react';
-import styled, { keyframes } from 'styled-components';
+import React from "react";
+import styled, { keyframes } from "styled-components";
 
 const getSlide = (childIndex, reverse) => keyframes`
   from {
@@ -15,29 +15,18 @@ const UsersWrapper = styled.section`
   overflow: hidden;
   padding: 0.5rem 0;
   display: flex;
-`;
-
-const UsersSliderContainer = styled.div`
-  display: flex;
   align-items: center;
-  justify-content: center;
-  width: 100%;
-  height: 5rem;
-  overflow: hidden;
-  position: relative;
-  background-color: rgba(50, 49, 102, 0.3);
-  border-radius: 25px;
 `;
 
 const UsersSlider = styled.span`
   display: inline-block;
-  animation: ${({ offset, reverse }) => getSlide(offset || 0, reverse)} 15s linear infinite;
+  animation: ${({ offset, reverse }) => getSlide(offset || 0, reverse)} 18s linear infinite;
   white-space: nowrap;
   overflow: hidden;
   position: absolute;
 
   ${UsersWrapper} {
-    flex-direction: ${({ reverse }) => (reverse ? 'row' : 'row-reverse')};
+    flex-direction: ${({ reverse }) => (reverse ? "row" : "row-reverse")};
   }
 
   @media (prefers-reduced-motion) {
@@ -45,30 +34,66 @@ const UsersSlider = styled.span`
   }
 `;
 
+const UsersSliderContainer = styled.div`
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 4.75rem;
+  overflow: hidden;
+  position: relative;
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  backdrop-filter: blur(8px);
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    #000 10%,
+    #000 90%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    #000 10%,
+    #000 90%,
+    transparent 100%
+  );
+
+  &:hover ${UsersSlider} {
+    animation-play-state: paused;
+  }
+`;
+
 const CompanyLogo = styled.span`
   position: relative;
-  height: ${(p) => p.height || '3rem'};
+  display: inline-flex;
+  align-items: center;
+  height: ${(p) => p.height || "2.5rem"};
   margin: 0 1rem;
   bottom: ${(p) => p.bottom || 0};
-  transition: opacity 125ms ease-in-out;
+  opacity: 0.85;
+  transition: opacity 150ms ease, transform 150ms ease;
 
   svg {
     height: 100%;
-    max-width: 128px;
+    width: auto;
+    max-width: 96px;
   }
 
   &:hover {
     opacity: 1;
+    transform: scale(1.12);
   }
 `;
 
 const SortedLogos = ({ users }) => (
   <UsersWrapper>
-    {/* TODO: remove this check after adding missing logos */}
     {users.map(
-      ({ key, logo: Logo }) =>
+      ({ name, logo: Logo }, index) =>
         Logo && (
-          <CompanyLogo key={key}>
+          <CompanyLogo key={name || index} title={name}>
             <Logo />
           </CompanyLogo>
         )

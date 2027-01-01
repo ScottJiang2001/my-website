@@ -1,10 +1,8 @@
-import React from 'react'
-import './Header.scss'
+import React from "react";
+import "./Header.scss";
 
-const Header = props => {
-    return (
-        <h> {props.Section} </h>
-    )
-}
+const Header = ({ Section }) => {
+	return <h2 className="section-header">{Section}</h2>;
+};
 
-export default Header
+export default Header;
